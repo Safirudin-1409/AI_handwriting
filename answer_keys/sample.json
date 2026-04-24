@@ -1,0 +1,64 @@
+{
+  "id": "sample",
+  "title": "Sample Science Quiz",
+  "subject": "General Science",
+  "total_marks": 16,
+  "questions": [
+    {
+      "question_number": 1,
+      "question_text": "What is the chemical formula of water?",
+      "expected_answer": "H2O",
+      "marks": 2,
+      "answer_type": "short",
+      "keywords": ["H2O", "hydrogen", "oxygen"]
+    },
+    {
+      "question_number": 2,
+      "question_text": "Which planet is known as the Red Planet?",
+      "expected_answer": "Mars",
+      "marks": 2,
+      "answer_type": "short",
+      "keywords": ["Mars"]
+    },
+    {
+      "question_number": 3,
+      "question_text": "What is the speed of light? (a) 3x10^8 m/s (b) 3x10^6 m/s (c) 3x10^10 m/s (d) 3x10^4 m/s",
+      "expected_answer": "a",
+      "marks": 2,
+      "answer_type": "mcq",
+      "keywords": []
+    },
+    {
+      "question_number": 4,
+      "question_text": "Who proposed the theory of relativity?",
+      "expected_answer": "Albert Einstein",
+      "marks": 2,
+      "answer_type": "short",
+      "keywords": ["Einstein"]
+    },
+    {
+      "question_number": 5,
+      "question_text": "What is photosynthesis?",
+      "expected_answer": "Photosynthesis is the process by which green plants use sunlight to synthesize nutrients from carbon dioxide and water, producing oxygen as a byproduct.",
+      "marks": 4,
+      "answer_type": "essay",
+      "keywords": ["sunlight", "carbon dioxide", "water", "oxygen", "plants", "nutrients"]
+    },
+    {
+      "question_number": 6,
+      "question_text": "The powerhouse of the cell is: (a) Nucleus (b) Ribosome (c) Mitochondria (d) Golgi body",
+      "expected_answer": "c",
+      "marks": 2,
+      "answer_type": "mcq",
+      "keywords": []
+    },
+    {
+      "question_number": 7,
+      "question_text": "What is Newton's First Law of Motion?",
+      "expected_answer": "An object at rest stays at rest and an object in motion stays in motion unless acted upon by an external force.",
+      "marks": 2,
+      "answer_type": "short",
+      "keywords": ["rest", "motion", "external force", "inertia"]
+    }
+  ]
+}
